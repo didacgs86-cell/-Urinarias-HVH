@@ -1,4 +1,4 @@
-const root=self.registration.scope,prefix='itu-'+root+'-',key=prefix+'v3';
+const root=self.registration.scope,prefix='itu-'+root+'-',key=prefix+'v4';
 const files=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-180.png'].map(x=>new URL(x,root).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const c=await caches.open(key);
